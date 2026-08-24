@@ -1,5 +1,4 @@
 
-Claude finished the response
 
 <div align="center"> <sub>˚ ༘ ⋆｡˚ ✦ ˚｡⋆༘ ˚</sub> <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=36&duration=3500&pause=1500&color=D9A441&background=00000000&center=true&vCenter=true&width=650&lines=SAYANTANI+MATRIX" /> <img src="https://readme-typing-svg.demolab.com?f
 
@@ -31,6 +30,7 @@ Claude is AI and can make mistakes. Please double-check responses.
 
 Readme · MD
 <div align="center">
+ 
 # Hey, I'm Sayantani 👋
  
 Computer Science student · Frontend dev in progress · into UI/UX & game dev on the side
