@@ -30,8 +30,7 @@ Claude is AI and can make mistakes. Please double-check responses.
 
 Readme · MD
 <div align="center">
- 
-# Hey, I'm Sayantani 👋
+ ۶ৎ Hey, I'm Sayantani 👋 ⋆˚𖤓˖°
  
 Computer Science student · Frontend dev in progress · into UI/UX & game dev on the side
  
@@ -41,19 +40,19 @@ Computer Science student · Frontend dev in progress · into UI/UX & game dev on
  
 </div>
 <br>
-### About
+‧₊ ♪˚⊹ About ‧₊ ♪˚⊹
  
 2nd year CS student at Adamas University, Kolkata. Building my base in **JavaScript, React, and DSA (C++)**, and slowly moving into the MERN stack. Also part of **GameLiminals**, the game dev club on campus, where I help run events and handle technical production.
  
 Outside of code: UI/UX design, sketching, and music.
  
 <br>
-### Tech
+𐙚⋆.˚ Tech Stack  𐙚⋆.˚
  
 <img src="https://skillicons.dev/icons?i=c,cpp,js,react,vite,html,css,git,figma&theme=dark" />
 <br><br>
  
-### GitHub Stats
+⋆˚࿔ GitHub Stats ⋆˚࿔
  
 <img src="https://github-readme-stats.vercel.app/api?username=sayantaniii&show_icons=true&hide_border=true&bg_color=05191D&title_color=D9A441&icon_color=D9A441&text_color=C0D0CE&hide_rank=true" width="48%"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=sayantaniii&theme=dark&hide_border=true&background=05191D&stroke=183C40&ring=D9A441&fire=F2D57E&currStreakLabel=D9A441&sideLabels=C0D0CE&currStreakNum=FFFFFF&sideNums=C0D0CE" width="48%"/>
