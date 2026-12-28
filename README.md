@@ -1,7 +1,7 @@
-Readme · MD
+
 <div align="center">
  
- ۶ৎ Hey, I'm Sayantani 👋 ⋆˚𖤓˖°
+  Hey, I'm Sayantani 👋 ⋆˚𖤓˖°
  
 Computer Science student · Frontend dev in progress · into UI/UX & game dev on the side
  
@@ -22,7 +22,7 @@ Event Coordinator, IETE
 Currently learning: React, Node.js, MongoDB and DSA in C++
  
 <br>
-𐙚⋆.˚ Tech Stack  𐙚⋆.˚
+𐙚⋆.˚     Tech Stack     𐙚⋆.˚
  
 <img src="https://skillicons.dev/icons?i=c,cpp,js,react,vite,html,css,git,figma&theme=dark" />
 <br><br>
