@@ -29,13 +29,15 @@ Currently learning: React, Node.js, MongoDB and DSA in C++
  
 ⋆˚࿔ GitHub Stats ⋆˚࿔
 
+<h1 align="center">Sayantani</h1>
+
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sayantaniii&theme=transparent" alt="Contribution graph">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sayantaniii&theme=nord_bright" alt="Contribution graph">
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sayantaniii&theme=transparent" alt="GitHub stats">
-  <img height="170" src="https://streak-stats.demolab.com?user=sayantaniii&theme=transparent&hide_border=true" alt="GitHub streak">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sayantaniii&theme=nord_bright" alt="GitHub stats">
+  <img height="170" src="https://streak-stats.demolab.com?user=sayantaniii&hide_border=true&background=ECEFF4&ring=5E81AC&fire=81A1C1&currStreakNum=2E3440&sideNums=2E3440&currStreakLabel=5E81AC&sideLabels=5E81AC&dates=4C566A" alt="GitHub streak">
 </p>
 <br>
 <div align="center">
