@@ -29,14 +29,29 @@ Currently learning: React, Node.js, MongoDB and DSA in C++
  
 ⋆˚࿔ GitHub Stats ⋆˚࿔
 
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sayantaniii&theme=nord_dark" alt="Contribution graph">
-</p>
+## 📊 GitHub Analytics
 
-<p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sayantaniii&theme=nord_dark" alt="GitHub stats">
-  <img height="170" src="https://streak-stats.demolab.com?user=sayantaniii&hide_border=true&background=2E3440&stroke=4C566A&ring=88C0D0&fire=88C0D0&currStreakNum=ECEFF4&sideNums=ECEFF4&currStreakLabel=88C0D0&sideLabels=88C0D0&dates=D8DEE9" alt="GitHub streak">
-</p>
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sayantaniii&show_icons=true&hide_border=true&bg_color=0D1117&title_color=BB9AF7&icon_color=7AA2F7&text_color=C0CAF5&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayantaniii&layout=compact&hide_border=true&bg_color=0D1117&title_color=BB9AF7&text_color=C0CAF5&langs_count=6" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=sayantaniii&hide_border=true&background=0D1117&ring=BB9AF7&fire=7AA2F7&currStreakLabel=BB9AF7&sideLabels=C0CAF5&dates=888888&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sayantaniii&bg_color=0D1117&color=C0CAF5&line=BB9AF7&point=7AA2F7&area=true&area_color=BB9AF7&hide_border=true&custom_title=Contribution%20Activity" />
+
+</div>
 <br>
 <div align="center">
 <sub>still learning, still building</sub>
