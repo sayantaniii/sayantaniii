@@ -29,8 +29,6 @@ Currently learning: React, Node.js, MongoDB and DSA in C++
  
 ⋆˚࿔ GitHub Stats ⋆˚࿔
 
-## 📊 GitHub Analytics
-
 <div align="center">
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sayantaniii&show_icons=true&hide_border=true&bg_color=0D1117&title_color=BB9AF7&icon_color=7AA2F7&text_color=C0CAF5&include_all_commits=true" />
@@ -46,10 +44,9 @@ Currently learning: React, Node.js, MongoDB and DSA in C++
 ---
 
 ## 📈 Contribution Activity
-
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sayantaniii&bg_color=0D1117&color=C0CAF5&line=BB9AF7&point=7AA2F7&area=true&area_color=BB9AF7&hide_border=true&custom_title=Contribution%20Activity" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sayantaniii&bg_color=0D1117&color=C0CAF5&line=BB9AF7&point=7AA2F7&area=true&area_color=BB9AF7&hide_border=true&custom_title=Yearly%20Contribution%20Activity&days=365" />
 
 </div>
 <br>
