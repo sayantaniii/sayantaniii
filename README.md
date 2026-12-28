@@ -29,15 +29,13 @@ Currently learning: React, Node.js, MongoDB and DSA in C++
  
 ⋆˚࿔ GitHub Stats ⋆˚࿔
 
-<h1 align="center">Sayantani</h1>
-
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sayantaniii&theme=nord_bright" alt="Contribution graph">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sayantaniii&theme=nord_dark" alt="Contribution graph">
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sayantaniii&theme=nord_bright" alt="GitHub stats">
-  <img height="170" src="https://streak-stats.demolab.com?user=sayantaniii&hide_border=true&background=ECEFF4&ring=5E81AC&fire=81A1C1&currStreakNum=2E3440&sideNums=2E3440&currStreakLabel=5E81AC&sideLabels=5E81AC&dates=4C566A" alt="GitHub streak">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sayantaniii&theme=nord_dark" alt="GitHub stats">
+  <img height="170" src="https://streak-stats.demolab.com?user=sayantaniii&hide_border=true&background=2E3440&stroke=4C566A&ring=88C0D0&fire=88C0D0&currStreakNum=ECEFF4&sideNums=ECEFF4&currStreakLabel=88C0D0&sideLabels=88C0D0&dates=D8DEE9" alt="GitHub streak">
 </p>
 <br>
 <div align="center">
