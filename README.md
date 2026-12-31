@@ -3,7 +3,7 @@
  
   Hey, I'm Sayantani 👋 ⋆˚𖤓˖°
  
-Computer Science student · Frontend dev in progress · into UI/UX & game dev on the side
+Computer Science student · Frontend dev in progress · regular hustler with back pain
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-05191D?style=flat-square&logo=linkedin&logoColor=D9A441)](https://www.linkedin.com/in/sayantani-chatterjee-43943a361/)
 [![Instagram](https://img.shields.io/badge/Instagram-05191D?style=flat-square&logo=instagram&logoColor=D9A441)](https://instagram.com/tani_biryani)
